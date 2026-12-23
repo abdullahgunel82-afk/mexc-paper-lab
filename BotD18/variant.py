@@ -1,0 +1,3 @@
+BOT='D'
+BTC_GATE=True
+MIN_VOLUME=1.8
